@@ -1,0 +1,277 @@
+{
+  "title": "Gestione degli interventi sul verde pubblico",
+  "description": "Richieste, priorità e avanzamento degli interventi di manutenzione del verde nei quartieri.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "interventi-territorio",
+      "title": "Interventi sul territorio",
+      "description": "Localizza le richieste di manutenzione e controlla priorità e stato.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Tipo intervento",
+        "Priorità",
+        "Stato",
+        "Quartiere",
+        "Luogo",
+        "Coordinate"
+      ],
+      "rows": [
+        [
+          "V-5301",
+          "Potatura alberi",
+          "Alta",
+          "Da assegnare",
+          "Riva Chiara",
+          "Parco delle Lanterne",
+          "45.0712, 11.7904"
+        ],
+        [
+          "V-5302",
+          "Sfalcio erba",
+          "Media",
+          "In lavorazione",
+          "Borgo delle Nubi",
+          "Giardino del Vento",
+          "45.0731, 11.7932"
+        ],
+        [
+          "V-5303",
+          "Rimozione ramo",
+          "Alta",
+          "Da assegnare",
+          "Piana Lumo",
+          "Viale dei Tigli",
+          "45.0689, 11.7877"
+        ],
+        [
+          "V-5304",
+          "Irrigazione",
+          "Bassa",
+          "Completato",
+          "Riva Chiara",
+          "Area Verde delle Vele",
+          "45.0701, 11.7926"
+        ],
+        [
+          "V-5305",
+          "Sfalcio erba",
+          "Media",
+          "In lavorazione",
+          "Colle Azzurro",
+          "Prato delle Lucciole",
+          "45.0750, 11.7891"
+        ],
+        [
+          "V-5306",
+          "Controllo albero",
+          "Media",
+          "Pianificato",
+          "Borgo delle Nubi",
+          "Parco delle Lanterne",
+          "45.0712, 11.7904"
+        ],
+        [
+          "V-5307",
+          "Potatura siepe",
+          "Bassa",
+          "Completato",
+          "Piana Lumo",
+          "Giardino del Vento",
+          "45.0731, 11.7932"
+        ],
+        [
+          "V-5308",
+          "Rimozione ramo",
+          "Alta",
+          "In lavorazione",
+          "Colle Azzurro",
+          "Viale dei Tigli",
+          "45.0689, 11.7877"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Tipo intervento",
+        "Priorità",
+        "Stato",
+        "Quartiere",
+        "Luogo",
+        "Coordinate"
+      ]
+    },
+    {
+      "id": "richieste-da-assegnare",
+      "title": "Richieste da assegnare",
+      "description": "Valuta le segnalazioni in attesa e prepara l'assegnazione alla squadra.",
+      "metrics": [
+        {
+          "label": "In attesa",
+          "value": "3"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Tipo intervento",
+        "Priorità",
+        "Quartiere",
+        "Luogo"
+      ],
+      "rows": [
+        [
+          "V-5301",
+          "Potatura alberi",
+          "Alta",
+          "Riva Chiara",
+          "Parco delle Lanterne"
+        ],
+        [
+          "V-5303",
+          "Rimozione ramo",
+          "Alta",
+          "Piana Lumo",
+          "Viale dei Tigli"
+        ],
+        [
+          "V-5309",
+          "Verifica siepe",
+          "Media",
+          "Colle Azzurro",
+          "Sentiero delle Vele"
+        ],
+        [
+          "V-5310",
+          "Sfalcio erba",
+          "Bassa",
+          "Borgo delle Nubi",
+          "Prato delle Lucciole"
+        ],
+        [
+          "V-5311",
+          "Controllo irrigazione",
+          "Media",
+          "Riva Chiara",
+          "Giardino del Vento"
+        ],
+        [
+          "V-5312",
+          "Potatura siepe",
+          "Bassa",
+          "Piana Lumo",
+          "Area Verde delle Vele"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Tipo intervento",
+        "Priorità",
+        "Quartiere",
+        "Luogo"
+      ]
+    },
+    {
+      "id": "squadre-e-lavori",
+      "title": "Squadre e lavori",
+      "description": "Consulta gli interventi pianificati e quelli già presi in carico.",
+      "metrics": [
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        },
+        {
+          "label": "Pianificati",
+          "value": "2"
+        },
+        {
+          "label": "Completati",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Tipo intervento",
+        "Squadra",
+        "Stato",
+        "Quartiere",
+        "Priorità"
+      ],
+      "rows": [
+        [
+          "V-5302",
+          "Sfalcio erba",
+          "Squadra Lumo",
+          "In lavorazione",
+          "Borgo delle Nubi",
+          "Media"
+        ],
+        [
+          "V-5305",
+          "Sfalcio erba",
+          "Squadra Vela",
+          "In lavorazione",
+          "Colle Azzurro",
+          "Media"
+        ],
+        [
+          "V-5308",
+          "Rimozione ramo",
+          "Squadra Nubi",
+          "In lavorazione",
+          "Colle Azzurro",
+          "Alta"
+        ],
+        [
+          "V-5306",
+          "Controllo albero",
+          "Squadra Lumo",
+          "Pianificato",
+          "Borgo delle Nubi",
+          "Media"
+        ],
+        [
+          "V-5313",
+          "Potatura alberi",
+          "Squadra Vela",
+          "Pianificato",
+          "Riva Chiara",
+          "Bassa"
+        ],
+        [
+          "V-5304",
+          "Irrigazione",
+          "Squadra Nubi",
+          "Completato",
+          "Riva Chiara",
+          "Bassa"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Tipo intervento",
+        "Squadra",
+        "Stato",
+        "Quartiere",
+        "Priorità"
+      ]
+    }
+  ],
+  "layout": "mappa"
+}
